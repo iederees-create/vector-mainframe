@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vector | Strategic Mainframe</title>
+    <link rel="stylesheet" href="hub-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;800&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --accent-glow: rgba(0, 112, 243, 0.4);
+        }
+        body { background: #000; color: #fff; }
+        .grid-bg { 
+            position: fixed; inset: 0; 
+            background: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-bg"></div>
+    <header class="hero" style="height: 60vh; background: none;">
+        <div class="reveal">
+            <p style="letter-spacing: 0.5em; font-family: 'JetBrains Mono'; font-size: 10px; color: #666;">OPERATION // CENTRIFUGE</p>
+            <h1 style="font-family: 'JetBrains Mono'; font-weight: 800; font-size: 4rem;">The Vector</h1>
+            <div style="width: 120px; height: 1px; background: #333; margin: 20px auto;"></div>
+            <p style="text-transform: none; font-size: 1rem; opacity: 0.5; font-family: 'Outfit';">Strategic Intelligence & Commercial Dominance Collective.</p>
+        </div>
+    </header>
+
+    <main class="product-grid" style="grid-template-columns: repeat(3, 1fr); margin-top: 20px;">
+        <!-- NODE 01: FITNESS PRO -->
+        <article class="card reveal" style="border-radius: 4px; border: 1px solid #222;">
+            <div>
+                <div class="pill" style="border-radius: 0; font-family: 'JetBrains Mono'; color: #c5ff00;">NODE_01 // VITA</div>
+                <h2 class="card-title" style="font-family: 'JetBrains Mono'; font-size: 1.5rem;">FitnessPro</h2>
+                <p class="card-desc">Advanced athlete management and biometric optimization Logic.</p>
+            </div>
+            <button class="btn-hub" style="border-radius: 0; background: #111; color: #fff; border: 1px solid #333;" onclick="window.location.href='fitness-pro/index.html'">ACCESS_BLUEPRINT</button>
+        </article>
+
+        <!-- NODE 02: PROP MASTER -->
+        <article class="card reveal" style="border-radius: 4px; border: 1px solid #222;">
+            <div>
+                <div class="pill" style="border-radius: 0; font-family: 'JetBrains Mono'; color: #3b82f6;">NODE_02 // RES</div>
+                <h2 class="card-title" style="font-family: 'JetBrains Mono'; font-size: 1.5rem;">PropMaster</h2>
+                <p class="card-desc">Autonomous building logistics and resident intelligence.</p>
+            </div>
+            <button class="btn-hub" style="border-radius: 0; background: #111; color: #fff; border: 1px solid #333;" onclick="window.location.href='prop-master/index.html'">ACCESS_BLUEPRINT</button>
+        </article>
+
+        <!-- NODE 03: CONSULT FLOW -->
+        <article class="card reveal" style="border-radius: 4px; border: 1px solid #222;">
+            <div>
+                <div class="pill" style="border-radius: 0; font-family: 'JetBrains Mono'; color: #d4af37;">NODE_03 // STRAT</div>
+                <h2 class="card-title" style="font-family: 'JetBrains Mono'; font-size: 1.5rem;">ConsultFlow</h2>
+                <p class="card-desc">High-security project delivery and strategic execution vault.</p>
+            </div>
+            <button class="btn-hub" style="border-radius: 0; background: #111; color: #fff; border: 1px solid #333;" onclick="window.location.href='consult-flow/index.html'">ACCESS_BLUEPRINT</button>
+        </article>
+
+        <!-- NODE 04: OMNI SHIELD -->
+        <article class="card reveal" style="border-radius: 4px; border: 1px solid #222; opacity: 0.8;">
+            <div>
+                <div class="pill" style="border-radius: 0; font-family: 'JetBrains Mono'; color: #ef4444;">NODE_04 // SEC</div>
+                <h2 class="card-title" style="font-family: 'JetBrains Mono'; font-size: 1.5rem;">OmniShield</h2>
+                <p class="card-desc">Private intelligence, digital defense, and executive surveillance.</p>
+            </div>
+            <button class="btn-hub" style="border-radius: 0; background: #111; color: #fff; border: 1px solid #333;" onclick="window.location.href='omni-shield/index.html'">ACCESS_BLUEPRINT</button>
+        </article>
+
+        <!-- NODE 05: LifeScale -->
+        <article class="card reveal" style="border-radius: 4px; border: 1px solid #222; opacity: 0.8;">
+            <div>
+                <div class="pill" style="border-radius: 0; font-family: 'JetBrains Mono'; color: #10b981;">NODE_05 // LAB</div>
+                <h2 class="card-title" style="font-family: 'JetBrains Mono'; font-size: 1.5rem;">LifeScale</h2>
+                <p class="card-desc">Precision longevity research and personalized lab optimization.</p>
+            </div>
+            <button class="btn-hub" style="border-radius: 0; background: #111; color: #fff; border: 1px solid #333;" onclick="window.location.href='lifescale/index.html'">ACCESS_BLUEPRINT</button>
+        </article>
+
+        <!-- NODE 06: LEGAL VAULT -->
+        <article class="card reveal" style="border-radius: 4px; border: 1px solid #222; opacity: 0.8;">
+            <div>
+                <div class="pill" style="border-radius: 0; font-family: 'JetBrains Mono'; color: #8b5cf6;">NODE_06 // LAW</div>
+                <h2 class="card-title" style="font-family: 'JetBrains Mono'; font-size: 1.5rem;">LegalVault</h2>
+                <p class="card-desc">Autonomous litigation control and document compliance engine.</p>
+            </div>
+            <button class="btn-hub" style="border-radius: 0; background: #111; color: #fff; border: 1px solid #333;" onclick="window.location.href='legal-vault/index.html'">ACCESS_BLUEPRINT</button>
+        </article>
+    </main>
+
+    <footer style="text-align: center; padding: 60px 20px; border-top: 1px solid #222; margin-top: 60px;">
+        <p style="font-family: 'JetBrains Mono'; font-size: 12px; color: #333;">// VECTOR MAIN_RECURSIVE SYSTEM // AUTH_REQUIRED // NO_LOGS</p>
+    </footer>
+<script src='assets/vector-core.js'></script></body>
+</html>
+
+
+

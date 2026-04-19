@@ -1,0 +1,125 @@
+/* ELITE ECOSYSTEMS: PORTFOLIO HUB STYLES */
+:root {
+  --bg: #050505;
+  --panel: rgba(255, 255, 255, 0.03);
+  --border: rgba(255, 255, 255, 0.08);
+  --sapphire: #0070f3;
+  --sapphire-glow: rgba(0, 112, 243, 0.2);
+  --titanium: #e2e8f0;
+  --text-dim: rgba(255, 255, 255, 0.5);
+  --font-display: 'Playfair Display', serif;
+  --font-sans: 'Outfit', sans-serif;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  background-color: var(--bg);
+  color: var(--titanium);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background: radial-gradient(circle at 50% 50%, var(--sapphire-glow) 0%, transparent 70%);
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  letter-spacing: -0.03em;
+  margin-bottom: 10px;
+  background: linear-gradient(to bottom, #fff 0%, var(--text-dim) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: var(--text-dim);
+  max-width: 600px;
+  margin-bottom: 40px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.product-grid {
+  max-width: 1200px;
+  margin: -100px auto 100px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 20px;
+  position: relative;
+  z-index: 10;
+}
+
+.card {
+  background: var(--panel);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+  border-radius: 32px;
+  padding: 48px;
+  transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  border-color: var(--sapphire);
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card-title { font-family: var(--font-display); font-size: 2rem; margin-bottom: 12px; }
+.card-desc { color: var(--text-dim); font-size: 0.95rem; margin-bottom: 30px; leading-relaxed; }
+
+.pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.btn-hub {
+  width: 100%;
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 16px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-hub:hover { background: var(--sapphire); color: #fff; }
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.reveal { animation: reveal 1s ease-out forwards; }
+
+
+
